@@ -1,0 +1,459 @@
+{
+  "format": "central-atendimento",
+  "version": 2,
+  "attendants": [
+    "Alexandre",
+    "Eduardo",
+    "Sérgio"
+  ],
+  "companies": [
+    {
+      "name": "ATIVE",
+      "login_hint": "sergio_ative@conecttasolucao.com.br",
+      "notes": "",
+      "chrome_profile": "Profile 4",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://www.chatmix.com.br/v2/chat/andamento/48648353",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://pronetfibra.sgp.net.br/accounts/login",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "GO FIBRA",
+      "login_hint": "",
+      "notes": "",
+      "chrome_profile": "",
+      "weekend_only": false,
+      "links": []
+    },
+    {
+      "name": "G3",
+      "login_hint": "sergio_g3@conecttasolucao.com.br",
+      "notes": "",
+      "chrome_profile": "Profile 4",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://srv3.chatmix.com.br/v2",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://g3telecompe.sgp.net.br/",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "IDM",
+      "login_hint": "sergio_idm@conecttasolucao.com.br",
+      "notes": "",
+      "chrome_profile": "Profile 5",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://srv5.chatmix.com.br/v3/logim",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://idmtelecom.sgp.net.br/accounts/login/",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "XINGU",
+      "login_hint": "sergio@giganet.com",
+      "notes": "",
+      "chrome_profile": "Profile 1",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://chat.intellectchat.com/app/login",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://giganetsaofelix.sgp.tsmx.com.br/accounts/login?next=/admin/cliente/5211/contratos/",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://giganetpa.sgp.net.br/accounts/login?next=/admin/",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://giganetfilial.sgp.tsmx.com.br/accounts/login?next=/admin/atendimento/cliente/599/ocorrencias/",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "GIGA-PE",
+      "login_hint": "sergio.conectta@giganetpe.com.br",
+      "notes": "",
+      "chrome_profile": "Profile 1",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://opasuite.giganetpetelecom.com.br/customer-service",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://ixc.giganetpetelecom.com.br/app/login",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "PEDRO",
+      "login_hint": "alexandre_pedrosoftware@conecttasolucao.com.br",
+      "notes": "",
+      "chrome_profile": "Profile 6",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://srv5.chatmix.com.br/v3/login",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://pedrosoft.sgp.net.br/",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "BUZZ",
+      "login_hint": "",
+      "notes": "",
+      "chrome_profile": "",
+      "weekend_only": false,
+      "links": []
+    },
+    {
+      "name": "ENET",
+      "login_hint": "",
+      "notes": "",
+      "chrome_profile": "",
+      "weekend_only": false,
+      "links": []
+    },
+    {
+      "name": "MS",
+      "login_hint": "sergioricardo",
+      "notes": "",
+      "chrome_profile": "Profile 7",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://msfibra.webchat.net.br/login/?next=",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://msfibra.sgp.net.br/",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "CABO",
+      "login_hint": "https://srv3.chatmix.com.br/v3/login",
+      "notes": "",
+      "chrome_profile": "Profile 10",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://srv3.chatmix.com.br/v3/login",
+          "auto_open": true
+        },
+        {
+          "kind": "Financeiro",
+          "url": "https://cabonetworktelecom.sgp.tsmx.com.br/accounts/login",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "PRIVATE",
+      "login_hint": "",
+      "notes": "",
+      "chrome_profile": "",
+      "weekend_only": false,
+      "links": []
+    },
+    {
+      "name": "LUCKY",
+      "login_hint": "",
+      "notes": "",
+      "chrome_profile": "",
+      "weekend_only": true,
+      "links": []
+    },
+    {
+      "name": "BH",
+      "login_hint": "",
+      "notes": "",
+      "chrome_profile": "",
+      "weekend_only": false,
+      "links": []
+    },
+    {
+      "name": "ULTRA",
+      "login_hint": "isteffenson2@hotmail.com",
+      "notes": "",
+      "chrome_profile": "Default",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://beta.evotrix.com.br/auth/sign-in?redirectURL=%2Fhome",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://ultranetma.sgplocal.com.br/accounts/login?next=/admin/",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "CIT",
+      "login_hint": "sergio_cit@conecttasolucao.com.br",
+      "notes": "",
+      "chrome_profile": "Profile 4",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://srv3.chatmix.com.br/",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://conecta.sgp.net.br/",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "COAST",
+      "login_hint": "sergio_coastline@conecttasolucao.com.br",
+      "notes": "",
+      "chrome_profile": "Profile 2",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://srv6.chatmix.com.br/v3/login",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://coastlinefibra.sgp.tsmx.com.br/",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "CLICK",
+      "login_hint": "sergio_clicknet@conecttasolucao.com.br",
+      "notes": "",
+      "chrome_profile": "Profile 7",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://www.chatmix.com.br/app/dash/home",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://portalclicknet.sgp.net.br/accounts/login?next=/admin",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "HOUSE",
+      "login_hint": "suporte@housenet.net.br",
+      "notes": "",
+      "chrome_profile": "Profile 6",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://srv6.chatmix.com.br/",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "https://sgp.housenet.net.br/admin/",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "G3LINK",
+      "login_hint": "",
+      "notes": "",
+      "chrome_profile": "",
+      "weekend_only": false,
+      "links": []
+    },
+    {
+      "name": "SPEED",
+      "login_hint": "",
+      "notes": "",
+      "chrome_profile": "",
+      "weekend_only": false,
+      "links": []
+    },
+    {
+      "name": "WEB SUL",
+      "login_hint": "atendimento_websul@conecttasolucao.com.br",
+      "notes": "",
+      "chrome_profile": "Default",
+      "weekend_only": false,
+      "links": [
+        {
+          "kind": "Atendimento",
+          "url": "https://srv3.chatmix.com.br/v2/",
+          "auto_open": true
+        },
+        {
+          "kind": "Painel técnico",
+          "url": "http://riosulfibra.ispfycloud.com.br:8080/index.php",
+          "auto_open": true
+        }
+      ]
+    },
+    {
+      "name": "BUZIOS",
+      "login_hint": "",
+      "notes": "",
+      "chrome_profile": "",
+      "weekend_only": false,
+      "links": []
+    }
+  ],
+  "teams": [
+    {
+      "name": "Equipe Eduardo + Alexandre + Sérgio",
+      "members": {
+        "Eduardo": [
+          "ATIVE",
+          "G3",
+          "GIGA-PE",
+          "GO FIBRA",
+          "IDM",
+          "PEDRO",
+          "XINGU"
+        ],
+        "Alexandre": [
+          "BH",
+          "BUZZ",
+          "CABO",
+          "ENET",
+          "LUCKY",
+          "MS",
+          "PRIVATE"
+        ],
+        "Sérgio": [
+          "CIT",
+          "CLICK",
+          "COAST",
+          "G3LINK",
+          "HOUSE",
+          "SPEED",
+          "ULTRA"
+        ]
+      }
+    },
+    {
+      "name": "Equipe Eduardo + Sérgio",
+      "members": {
+        "Eduardo": [
+          "BH",
+          "BUZIOS",
+          "ENET",
+          "G3",
+          "G3LINK",
+          "GO FIBRA",
+          "IDM",
+          "LUCKY",
+          "PEDRO",
+          "PRIVATE"
+        ],
+        "Sérgio": [
+          "ATIVE",
+          "CABO",
+          "CIT",
+          "CLICK",
+          "COAST",
+          "GIGA-PE",
+          "HOUSE",
+          "MS",
+          "ULTRA",
+          "WEB SUL",
+          "XINGU"
+        ]
+      }
+    },
+    {
+      "name": "Equipe Sérgio + Alexandre",
+      "members": {
+        "Alexandre": [
+          "BH",
+          "BUZZ",
+          "CABO",
+          "CIT",
+          "ENET",
+          "G3LINK",
+          "GO FIBRA",
+          "PEDRO",
+          "PRIVATE"
+        ],
+        "Sérgio": [
+          "ATIVE",
+          "CLICK",
+          "COAST",
+          "G3",
+          "GIGA-PE",
+          "HOUSE",
+          "IDM",
+          "LUCKY",
+          "MS",
+          "ULTRA",
+          "WEB SUL",
+          "XINGU"
+        ]
+      }
+    }
+  ],
+  "settings": {
+    "delay_ms": "400",
+    "dedupe": "1",
+    "order": "manual",
+    "warn_tabs": "60"
+  }
+}
